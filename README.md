@@ -82,9 +82,29 @@ pip install -r requirements.txt
 5. Open `EDA_Analysis.ipynb` in Jupyter Notebook to explore the analysis.
 6. Open `Mutual_Fund_Analytics_Dashboard.pbix` in Power BI Desktop to view the dashboard.
 
-## Conclusion
-This project demonstrates the use of Python, SQL, data visualization, and Power BI to analyze mutual fund datasets and generate meaningful insights.
+## Run the Complete Data Pipeline
 
+The project includes an automated Python script to run the complete data processing workflow.
+
+Run the following command from the project folder after activating the virtual environment:
+
+```bash
+python run_pipeline.py
+```
+
+The script automatically:
+1. Checks the availability of raw datasets.
+2. Cleans and preprocesses all 10 datasets.
+3. Validates data quality.
+4. Creates a backup of the existing SQLite database.
+5. Rebuilds the SQLite database with cleaned data.
+6. Executes SQL verification queries.
+
+If the pipeline completes successfully, it displays:
+
+`PIPELINE COMPLETED SUCCESSFULLY!`
+
+**Note:** Keep the raw datasets inside the `data/raw/` folder before running the pipeline.
 ## Organization
 Bluestock Fintech
 
